@@ -1,0 +1,8 @@
+Order: ORD-20260907-00001
+Customer: ahmed
+Date: 2026-09-07 23:22:04.512054
+
+Video Course x1 - $49.99
+
+Total: $49.99
+Status: paid

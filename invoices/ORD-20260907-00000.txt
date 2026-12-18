@@ -1,0 +1,8 @@
+Order: ORD-20260907-00000
+Customer: ahmed
+Date: 2026-09-07 23:13:34.965106
+
+Laptop x2 - $1999.98
+
+Total: $2024.98
+Status: paid

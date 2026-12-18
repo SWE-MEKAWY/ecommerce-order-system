@@ -1,0 +1,8 @@
+Order: ORD-20260908-00000
+Customer: ahmed
+Date: 2026-09-08 20:58:33.099097
+
+Keyboard x3 - $750.00
+
+Total: $5250.00
+Status: paid

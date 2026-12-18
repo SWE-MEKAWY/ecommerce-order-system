@@ -1,0 +1,8 @@
+Order: ORD-20260907-00002
+Customer: ahmed
+Date: 2026-09-07 23:29:27.981995
+
+Mouse x1 - $29.99
+
+Total: $30.99
+Status: paid
